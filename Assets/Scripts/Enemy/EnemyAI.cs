@@ -15,8 +15,7 @@ public class EnemyAI : MonoBehaviour
 
     [Header("Target")]
     public Transform player;
-    public Transform player1;
-    public Transform player2;
+
 
     [Header("Ranges")]
     public float detectionRange = 8f;
@@ -99,6 +98,7 @@ public class EnemyAI : MonoBehaviour
         {
             currentStateName = "No Player";
             StopMoving();
+            SceneManager.LoadScene("MainMenu");
             return;
         }
 

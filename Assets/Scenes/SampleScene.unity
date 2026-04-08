@@ -300,8 +300,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   enemyType: 0
   player: {fileID: 559714485}
-  player1: {fileID: 0}
-  player2: {fileID: 0}
   detectionRange: 6.61
   meleeRange: 1.2
   moveSpeed: 3
@@ -328,8 +326,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   enemyType: 0
   player: {fileID: 644434115}
-  player1: {fileID: 0}
-  player2: {fileID: 0}
   detectionRange: 6.61
   meleeRange: 1.2
   moveSpeed: 3
@@ -356,8 +352,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   enemyType: 0
   player: {fileID: 80412870}
-  player1: {fileID: 0}
-  player2: {fileID: 0}
   detectionRange: 6.61
   meleeRange: 1.2
   moveSpeed: 3
@@ -908,8 +902,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   enemyType: 0
   player: {fileID: 80412870}
-  player1: {fileID: 0}
-  player2: {fileID: 0}
   detectionRange: 7.73
   meleeRange: 1.2
   moveSpeed: 3
@@ -1074,8 +1066,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   enemyType: 0
   player: {fileID: 559714485}
-  player1: {fileID: 0}
-  player2: {fileID: 0}
   detectionRange: 7.71
   meleeRange: 1.2
   moveSpeed: 3
@@ -1102,8 +1092,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   enemyType: 0
   player: {fileID: 644434115}
-  player1: {fileID: 0}
-  player2: {fileID: 0}
   detectionRange: 7.71
   meleeRange: 1.2
   moveSpeed: 3
@@ -6642,7 +6630,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7111945995887735365, guid: 641fdcfc63b8be34192a1b69dea4d8ae, type: 3}
       propertyPath: m_Name
-      value: ButtonDoor
+      value: Trophy
       objectReference: {fileID: 0}
     - target: {fileID: 7111945995887735365, guid: 641fdcfc63b8be34192a1b69dea4d8ae, type: 3}
       propertyPath: m_IsActive
@@ -6827,7 +6815,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8598786880215401555, guid: eaaf6c4c6648f4db9a282c9c4b6c3074, type: 3}
       propertyPath: meleeRange
-      value: 2.08
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 8598786880215401555, guid: eaaf6c4c6648f4db9a282c9c4b6c3074, type: 3}
       propertyPath: gameSceneName
@@ -6835,7 +6823,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8598786880215401555, guid: eaaf6c4c6648f4db9a282c9c4b6c3074, type: 3}
       propertyPath: detectionRange
-      value: 79.8
+      value: 21.8
       objectReference: {fileID: 0}
     - target: {fileID: 8598786880215401555, guid: eaaf6c4c6648f4db9a282c9c4b6c3074, type: 3}
       propertyPath: obstacleMask.m_Bits
